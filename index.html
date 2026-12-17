@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="Portal Corporativo SGI MINIGRIP">
+  <link rel="manifest" href="./manifest.json">
+  <title>Portal SGI MINIGRIP</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #102b4e;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 440px;
+      padding: 32px 24px;
+      text-align: center;
+      background: white;
+      border: 1px solid #dce6ef;
+      border-radius: 20px;
+      box-shadow: 0 15px 45px rgba(16,43,78,.10);
+    }
+
+    .logo {
+      width: 85px;
+      height: 85px;
+      margin: 0 auto 20px;
+      display: grid;
+      place-items: center;
+      border-radius: 20px;
+      background: #102b4e;
+      color: white;
+      font-size: 27px;
+      font-weight: 900;
+    }
+
+    .brand {
+      color: #159447;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 25px;
+      margin: 12px 0;
+    }
+
+    p {
+      color: #607286;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .open {
+      display: block;
+      width: 100%;
+      margin-top: 25px;
+      padding: 17px;
+      border-radius: 12px;
+      background: #102b4e;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .open:active {
+      background: #1769aa;
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 11px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="app">
+
+    <div class="logo">SGI</div>
+
+    <div class="brand">MINIGRIP DE MÉXICO</div>
+
+    <h1>Portal Corporativo SGI</h1>
+
+    <p>
+      Accede desde aquí a las plataformas digitales,
+      sistemas de gestión y herramientas corporativas
+      de MINIGRIP.
+    </p>
+
+    <a
+      class="open"
+      href="https://script.google.com/a/macros/minigrip.com.mx/s/AKfycbzlujO7HKcrcJQIbLB4FmzXLz1Eazd2QD7RAr-zzq7ORJCjrDCEY_3_5GEp_2FgIA0x_g/exec"
+      target="_blank"
+      rel="noopener">
+      ABRIR PORTAL SGI
+    </a>
+
+    <p class="note">
+      Acceso mediante la cuenta corporativa de Google.
+    </p>
+
+  </main>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./service-worker.js");
+      });
+    }
+  </script>
+
+</body>
+</html>
