@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Portal SGI MINIGRIP",
+  "short_name": "SGI MINIGRIP",
+  "description": "Portal Corporativo de Sistemas de Gestión MINIGRIP",
+  "lang": "es-MX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#102b4e"
+}
